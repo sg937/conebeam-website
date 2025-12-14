@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if used later)
+node_modules/
+package-lock.json
+
+# Netlify
+.netlify/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
+.env
+.env.local

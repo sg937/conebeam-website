@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CONE BEAMへのお問い合わせ">
+    <title>Contact - CONE BEAM</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .contact-form {
+            background: #fff;
+            border: 6px solid #000;
+            padding: 3rem;
+            box-shadow: 12px 12px 0 #ff6600;
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 1.1rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            font-family: 'Arial', sans-serif;
+            font-size: 1rem;
+            border: 4px solid #000;
+            background: #f5f5f5;
+            transition: all 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            background: #ffff00;
+            border-color: #ff6600;
+        }
+
+        .form-group textarea {
+            min-height: 200px;
+            resize: vertical;
+        }
+
+        .contact-info {
+            background: #ffff00;
+            border: 4px solid #000;
+            padding: 2rem;
+            margin-bottom: 3rem;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .contact-info h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info p {
+            line-height: 1.8;
+        }
+
+        .contact-info a {
+            color: #000;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo"><img src="images/logos/CBLogo_Logo_Yellow_背景透明.png" alt="CONE BEAM"></a>
+            <ul>
+                <li><a href="index.html#news">NEWS</a></li>
+                <li><a href="films.html">FILMS</a></li>
+                <li><a href="zines.html">ZINES</a></li>
+                <li><a href="shops.html">SHOPS</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html" class="active">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact</h1>
+            <p class="page-subtitle">お問い合わせ</p>
+        </div>
+    </section>
+
+    <section class="contact-content">
+        <div class="contact-info">
+            <h2>📧 直接のお問い合わせ</h2>
+            <p>
+                X (Twitter): <a href="https://x.com/ConeBeam_Films" target="_blank">@ConeBeam_Films</a><br>
+                Email: <a href="mailto:shimegifilm@gmail.com">shimegifilm@gmail.com</a>
+            </p>
+        </div>
+
+        <div class="contact-form">
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <div class="form-group">
+                    <label for="name">お名前 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">メールアドレス *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">件名 *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">メッセージ *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-brutal">送信する</button>
+            </form>
+        </div>
+
+        <div class="contact-info" style="margin-top: 3rem; background: #f5f5f5;">
+            <h2>📝 フォームについて</h2>
+            <p>
+                お問い合わせフォームを有効にするには、<a href="https://formspree.io/" target="_blank">Formspree</a>でアカウントを作成し、フォームIDを取得してください。<br>
+                contact.htmlの「YOUR_FORM_ID」部分を実際のフォームIDに置き換えることで、フォームが機能します。
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>CONE BEAM</h3>
+                <p>日本未公開映画を広める映画サークル。<br>映画紹介ZINEや日本未公開映画のBlu-rayを制作しています。</p>
+            </div>
+            <div class="footer-section">
+                <h3>CONTACT</h3>
+                <p>
+                    X: <a href="https://x.com/ConeBeam_Films" target="_blank">@ConeBeam_Films</a><br>
+                    Email: <a href="mailto:shimegifilm@gmail.com">shimegifilm@gmail.com</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 CONE BEAM - All Rights Reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
